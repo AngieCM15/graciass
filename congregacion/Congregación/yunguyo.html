@@ -1,0 +1,1537 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Gracias Congregación de Yunguyo</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&family=Cinzel:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+/*======================================
+            RESET GENERAL
+======================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:linear-gradient(135deg,#f5ead6,#fffaf4,#f2e2c2);
+
+    color:#5b4632;
+
+    overflow-x:hidden;
+
+    min-height:100vh;
+
+}
+/*======================================
+            ESTRELLAS
+======================================*/
+#stars{
+
+    position:fixed;
+
+    inset:0;
+
+    z-index:-1;
+
+    overflow:hidden;
+
+}
+
+.star{
+
+    position:absolute;
+
+    width:3px;
+
+    height:3px;
+
+    border-radius:50%;
+
+    background:#ffe08a;
+
+    box-shadow:0 0 10px gold;
+
+    animation:twinkle linear infinite;
+
+}
+
+@keyframes twinkle{
+
+0%{opacity:.2;}
+
+50%{opacity:1;}
+
+100%{opacity:.2;}
+
+}
+/*======================================
+            HEADER
+======================================*/
+header{
+
+    padding:90px 20px 60px;
+
+    text-align:center;
+
+}
+
+header h1{
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:4rem;
+
+    color:#8b5e3c;
+
+    margin-bottom:20px;
+
+    text-shadow:0 8px 20px rgba(0,0,0,.15);
+
+}
+
+header p{
+
+    font-size:1.25rem;
+
+    color:#6d523d;
+
+}
+/*======================================
+        CARTA
+======================================*/
+#welcome{
+
+    position:fixed;
+
+    inset:0;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.70);
+
+    backdrop-filter:blur(8px);
+
+    z-index:9999;
+
+}
+
+.letter{
+
+    width:420px;
+
+    max-width:92%;
+
+}
+
+.paper{
+
+    background:white;
+
+    border-radius:20px;
+
+    padding:40px;
+
+    text-align:center;
+
+    box-shadow:0 25px 60px rgba(0,0,0,.35);
+
+}
+
+.paper h1{
+
+    color:#8b5e3c;
+
+    margin-bottom:20px;
+
+}
+
+.paper p{
+
+    line-height:2;
+
+    margin-bottom:30px;
+
+}
+
+.paper button{
+
+    background:#c79b3c;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+.paper button:hover{
+
+    background:#a97b22;
+
+    transform:scale(1.05);
+
+}
+
+/*======================================
+        BOTÓN MÚSICA
+======================================*/
+
+#musicBtn{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:65px;
+
+    height:65px;
+
+    border-radius:50%;
+
+    border:none;
+
+    background:#c79b3c;
+
+    color:white;
+
+    font-size:28px;
+
+    cursor:pointer;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.25);
+
+    transition:.4s;
+
+    z-index:1000;
+
+}
+
+#musicBtn:hover{
+
+    transform:scale(1.12);
+
+}
+
+/*======================================
+        CONTADOR
+======================================*/
+
+.contador{
+
+    width:250px;
+
+    height:250px;
+
+    margin:60px auto;
+
+    background:rgba(255,255,255,.70);
+
+    backdrop-filter:blur(12px);
+
+    border-radius:50%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+
+}
+
+.numero{
+
+    font-size:5rem;
+
+    color:#c79b3c;
+
+    font-weight:bold;
+
+}
+
+.texto{
+
+    font-size:20px;
+
+    color:#6b523d;
+
+}
+
+/*======================================
+        TARJETAS
+======================================*/
+
+.card{
+
+    max-width:1000px;
+
+    margin:70px auto;
+
+    padding:50px;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.65);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+
+}
+
+.card h2{
+
+    text-align:center;
+
+    color:#8b5e3c;
+
+    margin-bottom:25px;
+
+}
+
+.card p{
+
+    line-height:2;
+
+    font-size:18px;
+
+    text-align:justify;
+
+    margin-bottom:15px;
+
+}
+/*======================================
+            BIBLIA
+======================================*/
+
+.biblia-section{
+
+    padding:90px 20px;
+
+    text-align:center;
+
+}
+
+.biblia-section h2{
+
+    font-family:'Cinzel',serif;
+
+    color:#8b5e3c;
+
+    font-size:2.5rem;
+
+    margin-bottom:50px;
+
+}
+
+.book{
+
+    max-width:800px;
+
+    margin:auto;
+
+    display:flex;
+
+    gap:15px;
+
+    perspective:1800px;
+
+}
+
+.page{
+
+    flex:1;
+
+    padding:40px;
+
+    background:#fffaf2;
+
+    border:2px solid #e5c98b;
+
+    border-radius:18px;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.12);
+
+    transition:.8s;
+
+}
+
+.book:hover .left{
+
+    transform:rotateY(-18deg);
+
+}
+
+.book:hover .right{
+
+    transform:rotateY(18deg);
+
+}
+
+.page h3{
+
+    color:#8b5e3c;
+
+    margin-bottom:25px;
+
+}
+
+.page p{
+
+    line-height:2;
+
+    font-size:18px;
+
+}
+
+/*======================================
+            GALERÍA
+======================================*/
+
+.galeria{
+
+    padding:90px 20px;
+
+    text-align:center;
+
+}
+
+.galeria h2{
+
+    color:#8b5e3c;
+
+    margin-bottom:45px;
+
+    font-size:2.5rem;
+
+}
+
+.slider{
+
+    display:flex;
+
+    gap:25px;
+
+    overflow-x:auto;
+
+    scroll-behavior:smooth;
+
+    padding-bottom:15px;
+
+}
+
+.slider::-webkit-scrollbar{
+
+    height:10px;
+
+}
+
+.slider::-webkit-scrollbar-thumb{
+
+    background:#c79b3c;
+
+    border-radius:20px;
+
+}
+
+.slider img{
+
+    width:240px;
+
+    height:340px;
+
+    object-fit:cover;
+
+    border-radius:22px;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+    flex-shrink:0;
+
+    box-shadow:0 15px 30px rgba(0,0,0,.18);
+
+}
+
+.slider img:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 0 30px rgba(255,215,0,.6);
+
+}
+
+/*======================================
+            LIGHTBOX
+======================================*/
+
+#lightbox{
+
+    position:fixed;
+
+    inset:0;
+
+    display:none;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:rgba(0,0,0,.92);
+
+    z-index:99999;
+
+}
+
+#imagenGrande{
+
+    max-width:90%;
+
+    max-height:85%;
+
+    border-radius:15px;
+
+}
+
+#cerrar,
+#anterior,
+#siguiente{
+
+    position:absolute;
+
+    color:white;
+
+    cursor:pointer;
+
+    user-select:none;
+
+}
+
+#cerrar{
+
+    top:25px;
+
+    right:35px;
+
+    font-size:55px;
+
+}
+
+#anterior{
+
+    left:25px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    font-size:65px;
+
+}
+
+#siguiente{
+
+    right:25px;
+
+    top:50%;
+
+    transform:translateY(-50%);
+
+    font-size:65px;
+
+}
+
+/*======================================
+            TIMELINE
+======================================*/
+
+.timeline-section{
+
+    padding:90px 20px;
+
+}
+
+.timeline-section h2{
+
+    text-align:center;
+
+    color:#8b5e3c;
+
+    margin-bottom:60px;
+
+}
+
+.timeline{
+
+    max-width:900px;
+
+    margin:auto;
+
+    position:relative;
+
+}
+
+.timeline::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:28px;
+
+    width:4px;
+
+    height:100%;
+
+    background:#c79b3c;
+
+}
+
+.timeline-item{
+
+    display:flex;
+
+    margin-bottom:45px;
+
+}
+
+.circle{
+
+    width:58px;
+
+    height:58px;
+
+    border-radius:50%;
+
+    background:#c79b3c;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-size:25px;
+
+    z-index:2;
+
+}
+
+.content{
+
+    margin-left:25px;
+
+    background:white;
+
+    border-radius:18px;
+
+    padding:25px;
+
+    flex:1;
+
+    box-shadow:0 12px 25px rgba(0,0,0,.12);
+
+}
+
+.content h3{
+
+    color:#8b5e3c;
+
+    margin-bottom:12px;
+
+}
+
+.content p{
+
+    line-height:1.8;
+
+}
+
+/*======================================
+        MENSAJE FINAL
+======================================*/
+
+.gracias-final{
+
+    padding:90px 20px;
+
+    text-align:center;
+
+}
+
+.gracias-final h2{
+
+    color:#8b5e3c;
+
+    font-size:3rem;
+
+    margin-bottom:25px;
+
+}
+
+#typing{
+
+    max-width:900px;
+
+    margin:auto;
+
+    font-size:20px;
+
+    line-height:2;
+
+}
+
+/*======================================
+            FOOTER
+======================================*/
+
+footer{
+
+    background:#8b5e3c;
+
+    color:white;
+
+    text-align:center;
+
+    padding:45px 20px;
+
+}
+
+footer h2{
+
+    font-family:'Dancing Script',cursive;
+
+    font-size:2.8rem;
+
+    margin-bottom:15px;
+
+}
+
+footer p{
+
+    margin-top:10px;
+
+}
+
+/*======================================
+            RESPONSIVE
+======================================*/
+
+@media(max-width:768px){
+
+header h1{
+
+    font-size:2.6rem;
+
+}
+
+.book{
+
+    flex-direction:column;
+
+}
+
+.slider img{
+
+    width:180px;
+
+    height:250px;
+
+}
+
+.timeline::before{
+
+    left:22px;
+
+}
+
+.circle{
+
+    width:45px;
+
+    height:45px;
+
+    font-size:20px;
+
+}
+
+.content{
+
+    margin-left:18px;
+
+}
+
+#anterior,
+#siguiente{
+
+    font-size:45px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<!-- Carta de bienvenida -->
+
+<div id="welcome">
+
+    <div class="letter">
+
+        <div class="paper">
+
+            <h1>💖 Bienvenidos 💖</h1>
+
+            <p>
+
+                Querida Congregación de Yunguyo.
+
+                Con mucho cariño hemos preparado este pequeño recuerdo para expresar nuestro agradecimiento por todo el amor y hospitalidad recibidos durante esta hermosa semana.
+
+            </p>
+
+            <button id="abrirCarta">
+
+                Abrir recuerdo
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- Audio -->
+
+<audio id="musica" loop>
+
+    <source src="musica.mp3" type="audio/mpeg">
+
+</audio>
+
+<button id="musicBtn">
+
+🎵
+
+</button>
+
+<header>
+
+<h1>
+
+Querida Congregación de Yunguyo
+
+</h1>
+
+<p>
+
+Con cariño y gratitud por esta hermosa semana.
+
+</p>
+
+</header>
+
+<section class="contador">
+
+<div class="numero">
+
+24
+
+</div>
+
+<div class="texto">
+
+Recuerdos Compartidos
+
+</div>
+
+</section>
+
+<section class="biblia-section">
+
+<h2>
+
+📖 La Palabra de Jehová
+
+</h2>
+
+<div class="book">
+
+<div class="page left">
+
+<h3>
+
+Proverbios 17:17
+
+</h3>
+
+<p>
+
+"En todo tiempo ama el amigo,
+y es como un hermano en tiempo de angustia."
+
+</p>
+
+</div>
+
+<div class="page right">
+
+<h3>
+
+Colosenses 3:15
+
+</h3>
+
+<p>
+
+"Sean agradecidos."
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="mensaje">
+
+<div class="card">
+
+<h2>
+
+💛 Un Mensaje de Gratitud
+
+</h2>
+
+<p>
+
+Querida Congregación de Yunguyo:
+
+</p>
+
+<p>
+
+Queremos expresar nuestro más sincero agradecimiento por el cariño, la hospitalidad y la amabilidad con la que nos recibieron durante estos días.
+
+</p>
+
+<p>
+
+Cada sonrisa, cada abrazo, cada conversación y cada gesto de amor cristiano hicieron que esta semana fuera realmente inolvidable.
+
+</p>
+
+<p>
+
+Nos llevamos recuerdos muy valiosos, amistades sinceras y el hermoso ejemplo de unidad y amor que caracteriza a su congregación.
+
+</p>
+
+<p>
+
+Oramos para que Jehová continúe bendiciendo abundantemente a cada familia.
+
+</p>
+
+</div>
+
+</section>
+
+<section class="galeria">
+
+<h2>
+
+📸 Nuestros recuerdos
+
+</h2>
+
+<div class="coverflow">
+
+<div class="slider">
+
+<img src="imagenes/1.1.jpeg" class="foto">
+<img src="imagenes/1.2.jpeg" class="foto">
+<img src="imagenes/1.3.jpeg" class="foto">
+<img src="imagenes/1.4.jpeg" class="foto">
+<img src="imagenes/1.5.jpeg" class="foto">
+<img src="imagenes/1.6.jpeg" class="foto">
+<img src="imagenes/1.7.jpeg" class="foto">
+<img src="imagenes/1.8.jpeg" class="foto">
+<img src="imagenes/1.9.jpeg" class="foto">
+<img src="imagenes/1.10.jpeg" class="foto">
+<img src="imagenes/1.11.jpeg" class="foto">
+<img src="imagenes/1.12.jpeg" class="foto">
+<img src="imagenes/1.13.jpeg" class="foto">
+<img src="imagenes/1.14.jpeg" class="foto">
+<img src="imagenes/1.15.jpeg" class="foto">
+<img src="imagenes/1.16.jpeg" class="foto">
+<img src="imagenes/1.17.jpeg" class="foto">
+<img src="imagenes/1.18.jpeg" class="foto">
+<img src="imagenes/1.19.jpeg" class="foto">
+<img src="imagenes/1.20.jpeg" class="foto">
+<img src="imagenes/1.21.jpeg" class="foto">
+<img src="imagenes/1.22.jpeg" class="foto">
+<img src="imagenes/1.23.jpeg" class="foto">
+<img src="imagenes/1.24.jpeg" class="foto">
+
+</div>
+</div>
+</section>
+<!-- ========================================= -->
+<!-- LÍNEA DEL TIEMPO -->
+<!-- ========================================= -->
+
+<section class="timeline-section">
+
+    <h2>❤️ Los mejores momentos</h2>
+
+    <div class="timeline">
+
+        <div class="timeline-item">
+
+            <div class="circle">🌅</div>
+
+            <div class="content">
+
+                <h3>Día 1</h3>
+
+                <p>
+                    Con mucha ilusión llegamos a Yunguyo y comenzamos una semana llena de bendiciones.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="circle">🤝</div>
+
+            <div class="content">
+
+                <h3>Día 2</h3>
+
+                <p>
+                    Conocimos a hermanos muy cariñosos que nos hicieron sentir como en casa.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="circle">😊</div>
+
+            <div class="content">
+
+                <h3>Día 3</h3>
+
+                <p>
+                    Compartimos muchas sonrisas, conversaciones y momentos inolvidables.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="circle">📖</div>
+
+            <div class="content">
+
+                <h3>Día 4</h3>
+
+                <p>
+                    Disfrutamos de excelente alimento espiritual y del amor cristiano.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="circle">💖</div>
+
+            <div class="content">
+
+                <h3>Día 5</h3>
+
+                <p>
+                    Cada detalle recibido quedó grabado para siempre en nuestro corazón.
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="timeline-item">
+
+            <div class="circle">🙏</div>
+
+            <div class="content">
+
+                <h3>Despedida</h3>
+
+                <p>
+                    Nos despedimos con mucha gratitud, esperando volver a encontrarnos muy pronto.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ========================================= -->
+<!-- MENSAJE FINAL -->
+<!-- ========================================= -->
+
+<section class="gracias-final">
+
+    <h2>💖 Gracias por todo 💖</h2>
+
+    <p id="typing">
+
+        Su hospitalidad convirtió una semana especial en un recuerdo eterno.
+        Siempre guardaremos en nuestro corazón el cariño recibido.
+
+        Que Jehová continúe bendiciendo abundantemente a toda la Congregación de Yunguyo.
+
+    </p>
+
+</section>
+
+<!-- ========================================= -->
+<!-- LIGHTBOX -->
+<!-- ========================================= -->
+
+<div id="lightbox">
+
+    <span id="cerrar">&times;</span>
+
+    <span id="anterior">&#10094;</span>
+
+    <img id="imagenGrande" src="" alt="Imagen ampliada">
+
+    <span id="siguiente">&#10095;</span>
+
+</div>
+
+<!-- ========================================= -->
+<!-- FOOTER -->
+<!-- ========================================= -->
+
+<footer>
+
+    <h2>
+
+        Con mucho cariño ❤️
+
+    </h2>
+
+    <p>
+
+        Gracias Congregación de Yunguyo
+
+    </p>
+
+    <p>
+
+        "Sean agradecidos." — Colosenses 3:15
+
+    </p>
+
+</footer>
+
+<script>
+// =====================================
+// ELEMENTOS
+// =====================================
+
+const carta = document.getElementById("welcome");
+const abrirCarta = document.getElementById("abrirCarta");
+
+const musica = document.getElementById("musica");
+const musicBtn = document.getElementById("musicBtn");
+
+const stars = document.getElementById("stars");
+
+const lightbox = document.getElementById("lightbox");
+const imagenGrande = document.getElementById("imagenGrande");
+
+const cerrar = document.getElementById("cerrar");
+const anterior = document.getElementById("anterior");
+const siguiente = document.getElementById("siguiente");
+
+const fotos = document.querySelectorAll(".foto");
+
+let indice = 0;
+
+// =====================================
+// ABRIR CARTA
+// =====================================
+
+abrirCarta.addEventListener("click", () => {
+
+    carta.style.opacity = "0";
+
+    musica.play();
+
+    musicBtn.textContent = "⏸";
+
+    setTimeout(() => {
+
+        carta.style.display = "none";
+
+    },700);
+
+});
+
+// =====================================
+// BOTÓN MÚSICA
+// =====================================
+
+musicBtn.addEventListener("click", () => {
+
+    if(musica.paused){
+
+        musica.play();
+
+        musicBtn.textContent="⏸";
+
+    }else{
+
+        musica.pause();
+
+        musicBtn.textContent="🎵";
+
+    }
+
+});
+
+// =====================================
+// CREAR ESTRELLAS
+// =====================================
+
+for(let i=0;i<150;i++){
+
+    const star=document.createElement("div");
+
+    star.className="star";
+
+    star.style.left=Math.random()*100+"vw";
+
+    star.style.top=Math.random()*100+"vh";
+
+    star.style.animationDuration=(2+Math.random()*4)+"s";
+
+    star.style.opacity=Math.random();
+
+    stars.appendChild(star);
+
+}
+
+// =====================================
+// LIGHTBOX
+// =====================================
+
+fotos.forEach((foto,i)=>{
+
+    foto.addEventListener("click",()=>{
+
+        indice=i;
+
+        mostrarImagen();
+
+    });
+
+});
+
+function mostrarImagen(){
+
+    lightbox.style.display="flex";
+
+    imagenGrande.src=fotos[indice].src;
+
+}
+
+cerrar.onclick=()=>{
+
+    lightbox.style.display="none";
+
+};
+
+siguiente.onclick=()=>{
+
+    indice++;
+
+    if(indice>=fotos.length){
+
+        indice=0;
+
+    }
+
+    mostrarImagen();
+
+};
+
+anterior.onclick=()=>{
+
+    indice--;
+
+    if(indice<0){
+
+        indice=fotos.length-1;
+
+    }
+
+    mostrarImagen();
+
+};
+
+lightbox.addEventListener("click",(e)=>{
+
+    if(e.target===lightbox){
+
+        lightbox.style.display="none";
+
+    }
+
+});
+
+// =====================================
+// TECLADO
+// =====================================
+
+document.addEventListener("keydown",(e)=>{
+
+    if(lightbox.style.display==="flex"){
+
+        if(e.key==="ArrowRight"){
+
+            siguiente.click();
+
+        }
+
+        if(e.key==="ArrowLeft"){
+
+            anterior.click();
+
+        }
+
+        if(e.key==="Escape"){
+
+            cerrar.click();
+
+        }
+
+    }
+
+});
+// =====================================
+// CONTADOR ANIMADO
+// =====================================
+
+const numero = document.querySelector(".numero");
+
+let valor = 0;
+const destino = 24;
+
+const contador = setInterval(() => {
+
+    valor++;
+
+    numero.textContent = valor;
+
+    if (valor >= destino) {
+
+        clearInterval(contador);
+
+    }
+
+}, 80);
+
+// =====================================
+// EFECTO ESCRITURA
+// =====================================
+
+const texto = document.getElementById("typing");
+
+const contenido = texto.textContent;
+
+texto.textContent = "";
+
+let posicion = 0;
+
+function escribir() {
+
+    if (posicion < contenido.length) {
+
+        texto.textContent += contenido.charAt(posicion);
+
+        posicion++;
+
+        setTimeout(escribir, 35);
+
+    }
+
+}
+
+window.addEventListener("load", () => {
+
+    setTimeout(escribir, 1200);
+
+});
+
+// =====================================
+// ANIMACIÓN AL HACER SCROLL
+// =====================================
+
+const elementos = document.querySelectorAll(
+
+".card,.book,.contador,.timeline-item,.gracias-final"
+
+);
+
+elementos.forEach(el => {
+
+    el.style.opacity = "0";
+
+    el.style.transform = "translateY(60px)";
+
+    el.style.transition = "1s";
+
+});
+
+function aparecer() {
+
+    elementos.forEach(el => {
+
+        const top = el.getBoundingClientRect().top;
+
+        if (top < window.innerHeight - 100) {
+
+            el.style.opacity = "1";
+
+            el.style.transform = "translateY(0)";
+
+        }
+
+    });
+
+}
+
+window.addEventListener("scroll", aparecer);
+
+aparecer();
+
+// =====================================
+// CARRUSEL AUTOMÁTICO
+// =====================================
+
+const slider = document.querySelector(".slider");
+
+let mover = 0;
+
+function moverCarrusel() {
+
+    mover += 265;
+
+    if (mover >= slider.scrollWidth - slider.clientWidth) {
+
+        mover = 0;
+
+    }
+
+    slider.scrollTo({
+
+        left: mover,
+
+        behavior: "smooth"
+
+    });
+
+}
+
+setInterval(moverCarrusel, 3000);
+
+// =====================================
+// EFECTO HOVER EN FOTOS
+// =====================================
+
+document.querySelectorAll(".foto").forEach(foto => {
+
+    foto.addEventListener("mouseenter", () => {
+
+        foto.style.filter = "brightness(1.08)";
+
+    });
+
+    foto.addEventListener("mouseleave", () => {
+
+        foto.style.filter = "brightness(1)";
+
+    });
+
+});
+
+// =====================================
+// MENSAJE EN CONSOLA
+// =====================================
+console.log("Gracias Congregación de Yunguyo ❤️");
+</script>
+</body>
+</html>
